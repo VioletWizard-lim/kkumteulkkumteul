@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-28T03:00:04.918Z",
+  "updated": "2026-11-29T01:45:39.748Z",
   "items": [
+    {
+      "id": "live-cd60eeee3b",
+      "addedDate": "2026-11-29",
+      "archived": false,
+      "published": "2026-11-28T15:09:41.000Z",
+      "source": "CitiNewsroom.com",
+      "url": "https://www.citinewsroom.com/2026/11/ghana-needs-national-conversation-on-purpose-of-education-ups-appiah-danquah/",
+      "title": "Ghana needs national conversation on purpose of education – UP’s Appiah Danquah",
+      "titleKo": "가나에는 교육 목적에 대한 국가적 대화가 필요합니다 – UP의 Appiah Danquah",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "가나에는 교육 목적에 대한 국가적 대화가 필요합니다 – UP의 Appiah Danquah"
+      ],
+      "summaryEn": [
+        "Ghana needs national conversation on purpose of education – UP’s Appiah Danquah"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-a27af2b1dd",
       "addedDate": "2026-11-28",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Canada attracts interest as a partner in Arctic higher education cooperation"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-938d8e1b70",
-      "addedDate": "2026-10-29",
-      "archived": false,
-      "published": "2026-10-26T13:12:45.000Z",
-      "source": "UA.NEWS",
-      "url": "https://ua.news/en/world/shkoli-finliandiyi-dedali-chastishe-povidomliaiut-politsiyi-pro-pogrozi-yle-news",
-      "title": "Finnish schools increasingly report threats to police — YLE News",
-      "titleKo": "핀란드 학교, 경찰에 대한 위협 신고 증가 — YLE News",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드 학교, 경찰에 대한 위협 신고 증가 — YLE News"
-      ],
-      "summaryEn": [
-        "Finnish schools increasingly report threats to police — YLE News"
       ],
       "body": [],
       "words": [],
