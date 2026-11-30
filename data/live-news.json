@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-29T01:45:39.748Z",
+  "updated": "2026-11-30T02:19:55.409Z",
   "items": [
+    {
+      "id": "live-3b59d624ec",
+      "addedDate": "2026-11-30",
+      "archived": false,
+      "published": "2026-11-30T01:35:00.000Z",
+      "source": "Lowy Institute",
+      "url": "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works",
+      "title": "From joining to becoming NATO: Learning how the alliance works",
+      "titleKo": "NATO 가입에서 가입까지: 동맹이 어떻게 작동하는지 배우기",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "NATO 가입에서 가입까지: 동맹이 어떻게 작동하는지 배우기"
+      ],
+      "summaryEn": [
+        "From joining to becoming NATO: Learning how the alliance works"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-cd60eeee3b",
       "addedDate": "2026-11-29",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Greece, Portugal and Finland Join Forces in Digital Health Education"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-5880aa4fe7",
-      "addedDate": "2026-10-30",
-      "archived": false,
-      "published": "2026-10-29T15:14:33.000Z",
-      "source": "Opetushallitus",
-      "url": "https://www.oph.fi/en/news/2026/canada-attracts-interest-partner-arctic-higher-education-cooperation",
-      "title": "Canada attracts interest as a partner in Arctic higher education cooperation",
-      "titleKo": "캐나다, 북극 고등교육 협력 파트너로 관심 끌다",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "캐나다, 북극 고등교육 협력 파트너로 관심 끌다"
-      ],
-      "summaryEn": [
-        "Canada attracts interest as a partner in Arctic higher education cooperation"
       ],
       "body": [],
       "words": [],
