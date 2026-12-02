@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-01T09:39:36.895Z",
+  "updated": "2026-12-02T16:31:27.312Z",
   "items": [
+    {
+      "id": "live-c0164259e9",
+      "addedDate": "2026-12-03",
+      "archived": false,
+      "published": "2026-12-01T12:51:10.000Z",
+      "source": "Yle News",
+      "url": "https://yle.fi/a/74-20259982?origin=rss",
+      "title": "Finnish schools advised to plan for drone threats",
+      "titleKo": "핀란드 학교에 드론 위협에 대비하라고 권고",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "올해 여러 대의 탄두 운반 드론이 핀란드 영토로 침입했습니다."
+      ],
+      "summaryEn": [
+        "Several warhead-carrying drones have strayed into Finnish territory this year."
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-c450734216",
       "addedDate": "2026-12-01",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "AFS Intercultural Fair offers 600 students a taste of life in 14 countries"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-67b4786ab2",
-      "addedDate": "2026-11-01",
-      "archived": false,
-      "published": "2026-10-26T12:07:00.000Z",
-      "source": "університет «Львівська політехніка",
-      "url": "https://lpnu.ua/en/news/lviv-polytechnic-and-finnish-partners-develop-cooperation-civil-protection-education-and",
-      "title": "Lviv Polytechnic and Finnish Partners Develop Cooperation in Civil Protection, Education, and Innovation",
-      "titleKo": "Lviv Polytechnic과 핀란드 파트너, 시민 보호, 교육 및 혁신 분야에서 협력 개발",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "Lviv Polytechnic과 핀란드 파트너, 시민 보호, 교육 및 혁신 분야에서 협력 개발"
-      ],
-      "summaryEn": [
-        "Lviv Polytechnic and Finnish Partners Develop Cooperation in Civil Protection, Education, and Innovation"
       ],
       "body": [],
       "words": [],
