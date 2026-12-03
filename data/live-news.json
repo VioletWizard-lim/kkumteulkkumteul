@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-02T16:31:27.312Z",
+  "updated": "2026-12-03T20:47:57.551Z",
   "items": [
+    {
+      "id": "live-5f4de7b573",
+      "addedDate": "2026-12-04",
+      "archived": false,
+      "published": "2026-12-03T08:37:50.000Z",
+      "source": "Pulse Kenya",
+      "url": "https://www.pulse.co.ke/story/uasin-gishu-finland-canada-scandal-fundraiser-2026120307462494574",
+      "title": "Uasin Gishu Elders Plan Harambee to Rescue Families Who Lost 1 Billion in Finland-Canada Education Scandal",
+      "titleKo": "Uasin Gishu 장로들은 핀란드-캐나다 교육 스캔들에서 10억 달러를 잃은 가족을 구출하기 위해 Harambee를 계획합니다",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "Uasin Gishu 장로들은 핀란드-캐나다 교육 스캔들에서 10억 달러를 잃은 가족을 구출하기 위해 Harambee를 계획합니다"
+      ],
+      "summaryEn": [
+        "Uasin Gishu Elders Plan Harambee to Rescue Families Who Lost 1 Billion in Finland-Canada Education Scandal"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-c0164259e9",
       "addedDate": "2026-12-03",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "The idea stems from concern about declining skills."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-53d55ebfc9",
-      "addedDate": "2026-11-02",
-      "archived": false,
-      "published": "2026-11-01T10:22:40.000Z",
-      "source": "The Standard (HK)",
-      "url": "https://www.thestandard.com.hk/news/article/347147/AFS-Intercultural-Fair-offers-600-students-a-taste-of-life-in-14-countries",
-      "title": "AFS Intercultural Fair offers 600 students a taste of life in 14 countries",
-      "titleKo": "AFS 이문화 박람회에서는 600명의 학생들에게 14개국의 삶을 맛볼 수 있는 기회를 제공합니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "AFS 이문화 박람회에서는 600명의 학생들에게 14개국의 삶을 맛볼 수 있는 기회를 제공합니다."
-      ],
-      "summaryEn": [
-        "AFS Intercultural Fair offers 600 students a taste of life in 14 countries"
       ],
       "body": [],
       "words": [],
