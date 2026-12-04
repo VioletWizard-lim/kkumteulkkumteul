@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-03T20:47:57.551Z",
+  "updated": "2026-12-04T10:28:49.568Z",
   "items": [
+    {
+      "id": "live-4ef92904ef",
+      "addedDate": "2026-12-04",
+      "archived": false,
+      "published": "2026-12-04T03:45:13.000Z",
+      "source": "Google News",
+      "url": "https://nairobiwire.com/2026/12/uasin-gishu-overseas-education-programme-sh374-million-fundraiser.html",
+      "title": "Finland Education Scandal: Uasin Gishu Elders Turn to Kenyans to Raise Sh374 Million - Nairobi Wire -",
+      "titleKo": "핀란드 교육 스캔들: 우아신 기슈(Uasin Gishu) 장로들이 3억 7,400만 달러 모금을 위해 케냐인에게 도움을 요청 - Nairobi Wire -",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드 교육 스캔들: Uasin Gishu 장로들이 케냐인에게 도움을 받아 3억 7,400만 달러를 모금 Nairobi Wire -"
+      ],
+      "summaryEn": [
+        "Finland Education Scandal: Uasin Gishu Elders Turn to Kenyans to Raise Sh374 Million Nairobi Wire -"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-5f4de7b573",
       "addedDate": "2026-12-04",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Sixteen-year-old Cameron just wants to get into high school, but the programmes supposed to help kids like him are instead keeping him out."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-c8771dd80a",
-      "addedDate": "2026-11-03",
-      "archived": false,
-      "published": "2026-11-02T12:02:48.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20254619?origin=rss",
-      "title": "Should Finland test every pupil at a national level? Researchers say no",
-      "titleKo": "핀란드는 국가 차원에서 모든 학생을 시험해야 합니까? 연구자들은 그렇지 않다고 말한다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "이 아이디어는 기술 저하에 대한 우려에서 비롯됩니다."
-      ],
-      "summaryEn": [
-        "The idea stems from concern about declining skills."
       ],
       "body": [],
       "words": [],
