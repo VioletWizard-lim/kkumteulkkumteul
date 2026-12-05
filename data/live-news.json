@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-04T10:28:49.568Z",
+  "updated": "2026-12-05T02:43:36.213Z",
   "items": [
+    {
+      "id": "live-8a6d5c32da",
+      "addedDate": "2026-12-05",
+      "archived": false,
+      "published": "2026-12-04T15:17:13.000Z",
+      "source": "Suomen Pankki",
+      "url": "https://www.suomenpankki.fi/fi/ajankohtaista/puheet-ja-haastattelut/2026/economic-and-financial-education-a-central-bank-perspective-and-lessons-from-finland-01.12.2026",
+      "title": "Economic and Financial Education: A Central Bank Perspective and Lessons from Finland 01.12.2026",
+      "titleKo": "경제 및 금융 교육: 중앙은행의 관점과 핀란드의 교훈 2026년 1월 12일",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "경제 및 금융 교육: 중앙은행의 관점과 핀란드의 교훈 2026년 1월 12일"
+      ],
+      "summaryEn": [
+        "Economic and Financial Education: A Central Bank Perspective and Lessons from Finland 01.12.2026"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-4ef92904ef",
       "addedDate": "2026-12-04",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finland, Qatar explore cooperation in education, digitalisation and AI"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-5cceae470e",
-      "addedDate": "2026-11-05",
-      "archived": false,
-      "published": "2026-11-04T12:46:43.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20255026?origin=rss",
-      "title": "\"All kids deserve an education\" — Finnish-American family can't get son into high school",
-      "titleKo": "\"모든 아이들은 교육을 받을 자격이 있습니다\" — 핀란드계 미국인 가정은 아들을 고등학교에 보낼 수 없습니다",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "16세의 Cameron은 단지 고등학교에 가고 싶어하지만 그와 같은 아이들을 돕기로 되어 있는 프로그램이 그를 막고 있습니다."
-      ],
-      "summaryEn": [
-        "Sixteen-year-old Cameron just wants to get into high school, but the programmes supposed to help kids like him are instead keeping him out."
       ],
       "body": [],
       "words": [],
