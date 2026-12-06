@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-05T02:43:36.213Z",
+  "updated": "2026-12-06T01:58:29.269Z",
   "items": [
+    {
+      "id": "live-6db74e47a3",
+      "addedDate": "2026-12-06",
+      "archived": false,
+      "published": "2026-12-05T19:50:39.000Z",
+      "source": "MidlandToday.ca",
+      "url": "https://www.midlandtoday.ca/local-news/childhood-unplugged-nature-nurtures-tay-forest-school-grand-opening-13078374",
+      "title": "Childhood unplugged: Tay forest school puts down roots",
+      "titleKo": "어린 시절 언플러그드: Tay 숲 학교가 뿌리를 내렸습니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "어린 시절 언플러그드: Tay 숲 학교가 뿌리를 내렸습니다."
+      ],
+      "summaryEn": [
+        "Childhood unplugged: Tay forest school puts down roots"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-8a6d5c32da",
       "addedDate": "2026-12-05",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "The man lost his job after the lower court found him guilty."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-2cbee215fe",
-      "addedDate": "2026-11-06",
-      "archived": false,
-      "published": "2026-11-05T22:12:57.000Z",
-      "source": "Qatar Tribune",
-      "url": "https://www.qatar-tribune.com/article/262884/nation/finland-qatar-explore-cooperation-in-education-digitalisation-and-ai",
-      "title": "Finland, Qatar explore cooperation in education, digitalisation and AI",
-      "titleKo": "핀란드, 카타르, 교육, 디지털화, AI 분야 협력 모색",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드, 카타르, 교육, 디지털화, AI 분야 협력 모색"
-      ],
-      "summaryEn": [
-        "Finland, Qatar explore cooperation in education, digitalisation and AI"
       ],
       "body": [],
       "words": [],
