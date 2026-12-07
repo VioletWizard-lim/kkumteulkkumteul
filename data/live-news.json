@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T01:58:29.269Z",
+  "updated": "2026-12-07T02:10:16.516Z",
   "items": [
+    {
+      "id": "live-b5b542723d",
+      "addedDate": "2026-12-07",
+      "archived": false,
+      "published": "2026-12-07T01:40:49.000Z",
+      "source": "Teacher Magazine",
+      "url": "https://www.teachermagazine.com/au_en/articles/what-happened-to-finnish-education",
+      "title": "What happened to Finnish education?",
+      "titleKo": "핀란드 교육은 어떻게 되었나요?",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드 교육은 어떻게 되었나요?"
+      ],
+      "summaryEn": [
+        "What happened to Finnish education?"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-6db74e47a3",
       "addedDate": "2026-12-06",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "How Finland Built a World-Leading Education System by Removing Standardized Tests, Cutting Homework, and Valuing Teachers Like Doctors"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-e4eee0b09f",
-      "addedDate": "2026-11-07",
-      "archived": false,
-      "published": "2026-11-06T06:54:00.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20255435?origin=rss",
-      "title": "Teacher cleared of child abuse conviction on appeal",
-      "titleKo": "아동학대 항소심에서 교사 무죄 선고",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "그 남자는 하급 법원에서 유죄 판결을 받은 후 직장을 잃었습니다."
-      ],
-      "summaryEn": [
-        "The man lost his job after the lower court found him guilty."
       ],
       "body": [],
       "words": [],
