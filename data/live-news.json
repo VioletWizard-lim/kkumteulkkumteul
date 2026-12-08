@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-07T02:10:16.516Z",
+  "updated": "2026-12-08T06:56:22.040Z",
   "items": [
+    {
+      "id": "live-36ee8a303b",
+      "addedDate": "2026-12-08",
+      "archived": false,
+      "published": "2026-12-07T21:53:33.000Z",
+      "source": "WSYX",
+      "url": "https://abc6onyourside.com/sports/content/columbus-flight-takes-off-at-finland-elementary-school-students-players-nwsl-national-womens-soccer-league-haslam-sports-group-expansion-team-lucy-rushton-general-manager-17th-head-coach-january-1-signing",
+      "title": "Columbus Flight takes off at Finland Elementary School",
+      "titleKo": "콜럼버스 비행기가 핀란드 초등학교에서 이륙합니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "콜럼버스 비행기가 핀란드 초등학교에서 이륙합니다."
+      ],
+      "summaryEn": [
+        "Columbus Flight takes off at Finland Elementary School"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-b5b542723d",
       "addedDate": "2026-12-07",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finnish state body calls songs about God in schools “discrimination”"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-4193fa7d41",
-      "addedDate": "2026-11-08",
-      "archived": false,
-      "published": "2026-11-07T07:12:41.000Z",
-      "source": "Engineerine",
-      "url": "https://engineerine.com/finland-education-no-tests/",
-      "title": "How Finland Built a World-Leading Education System by Removing Standardized Tests, Cutting Homework, and Valuing Teachers Like Doctors",
-      "titleKo": "핀란드가 표준화된 시험을 없애고, 숙제를 줄이고, 교사를 의사처럼 소중히 여김으로써 세계 최고의 교육 시스템을 구축한 방법",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드가 표준화된 시험을 없애고, 숙제를 줄이고, 교사를 의사처럼 소중히 여김으로써 세계 최고의 교육 시스템을 구축한 방법"
-      ],
-      "summaryEn": [
-        "How Finland Built a World-Leading Education System by Removing Standardized Tests, Cutting Homework, and Valuing Teachers Like Doctors"
       ],
       "body": [],
       "words": [],
