@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-08T06:56:22.040Z",
+  "updated": "2026-12-09T05:13:12.573Z",
   "items": [
+    {
+      "id": "live-ed14902021",
+      "addedDate": "2026-12-09",
+      "archived": false,
+      "published": "2026-12-08T20:35:06.000Z",
+      "source": "Unicef",
+      "url": "https://www.unicef.org/digitaleducation/stories/impact-and-scale-learning-pioneers-programme-innovation-camp-2026",
+      "title": "Impact and scale: Learning Pioneers Programme Innovation Camp 2026",
+      "titleKo": "영향 및 규모: 학습 개척자 프로그램 혁신 캠프 2026",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "영향 및 규모: 학습 개척자 프로그램 혁신 캠프 2026"
+      ],
+      "summaryEn": [
+        "Impact and scale: Learning Pioneers Programme Innovation Camp 2026"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-36ee8a303b",
       "addedDate": "2026-12-08",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Idaho State University Prof."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-e7cf27f88e",
-      "addedDate": "2026-11-09",
-      "archived": false,
-      "published": "2026-11-06T22:37:22.000Z",
-      "source": "СПЖ",
-      "url": "https://spzh.eu/en/news/93431-finnish-state-body-calls-songs-about-god-in-schools-discrimination",
-      "title": "Finnish state body calls songs about God in schools “discrimination”",
-      "titleKo": "핀란드 정부 기관, 학교에서 신에 관한 노래를 “차별”이라고 비난",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드 정부 기관, 학교에서 신에 관한 노래를 “차별”이라고 비난"
-      ],
-      "summaryEn": [
-        "Finnish state body calls songs about God in schools “discrimination”"
       ],
       "body": [],
       "words": [],
