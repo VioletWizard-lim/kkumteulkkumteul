@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-09T05:13:12.573Z",
+  "updated": "2026-12-10T09:07:10.430Z",
   "items": [
+    {
+      "id": "live-38ead4e716",
+      "addedDate": "2026-12-10",
+      "archived": false,
+      "published": "2026-12-10T07:00:00.000Z",
+      "source": "Cision News",
+      "url": "https://news.cision.com/hemso-fastighets-ab/r/hemso-in-long-term-partnership-with-hanken-school-of-economics-to-develop-campus-in-helsinki,c4434978",
+      "title": "Hemsö in long-term partnership with Hanken School of Economics to develop campus in Helsinki",
+      "titleKo": "Hemsö는 헬싱키에 캠퍼스를 개발하기 위해 Hanken School of Economics와 장기적인 파트너십을 맺고 있습니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "Hemsö는 헬싱키에 캠퍼스를 개발하기 위해 Hanken School of Economics와 장기적인 파트너십을 맺고 있습니다."
+      ],
+      "summaryEn": [
+        "Hemsö in long-term partnership with Hanken School of Economics to develop campus in Helsinki"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-ed14902021",
       "addedDate": "2026-12-09",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Negaunee High School Finnish teacher retires after 47 years"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-1c146d7476",
-      "addedDate": "2026-11-10",
-      "archived": false,
-      "published": "2026-11-09T23:23:21.000Z",
-      "source": "Idaho State University",
-      "url": "https://www.isu.edu/news/2026-fall/idaho-state-university-prof-receives-fulbright-scholar-award-to-conduct-research-in-finland.html",
-      "title": "Idaho State University Prof. Receives Fulbright Scholar Award to Conduct Research in Finland",
-      "titleKo": "아이다호 주립대학교 교수, 핀란드에서 연구 수행으로 풀브라이트 학자상 수상",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "아이다호 주립대학교 교수"
-      ],
-      "summaryEn": [
-        "Idaho State University Prof."
       ],
       "body": [],
       "words": [],
