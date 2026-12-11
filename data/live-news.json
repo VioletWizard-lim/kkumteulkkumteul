@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-10T09:07:10.430Z",
+  "updated": "2026-12-11T10:43:28.374Z",
   "items": [
+    {
+      "id": "live-71717dfed6",
+      "addedDate": "2026-12-11",
+      "archived": false,
+      "published": "2026-12-11T09:03:15.000Z",
+      "source": "Yle News",
+      "url": "https://yle.fi/a/74-20261879?origin=rss",
+      "title": "Finland to introduce English-language proficiency requirement for foreign students",
+      "titleKo": "핀란드, 외국인 학생을 위한 영어 능력 요건 도입",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "정부에 따르면 일부 학생들은 영어 실력이 부족하여 졸업이 불가능하다고 합니다."
+      ],
+      "summaryEn": [
+        "Some students arrive with insufficient English language skills, making it impossible for them to graduate, according to the governemnt."
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-38ead4e716",
       "addedDate": "2026-12-10",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Hydrogen Technologies Learning for Schoolchildren"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-5df1bf1792",
-      "addedDate": "2026-11-11",
-      "archived": false,
-      "published": "2026-11-10T04:09:00.000Z",
-      "source": "Upper Michigan's Source",
-      "url": "https://www.uppermichiganssource.com/2026/11/10/negaunee-high-school-finnish-teacher-retires-after-47-years/",
-      "title": "Negaunee High School Finnish teacher retires after 47 years",
-      "titleKo": "Negaunee High School 핀란드 교사, 47년 만에 은퇴",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "Negaunee High School 핀란드 교사, 47년 만에 은퇴"
-      ],
-      "summaryEn": [
-        "Negaunee High School Finnish teacher retires after 47 years"
       ],
       "body": [],
       "words": [],
