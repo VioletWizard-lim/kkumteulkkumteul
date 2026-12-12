@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-11T10:43:28.374Z",
+  "updated": "2026-12-12T10:51:09.589Z",
   "items": [
+    {
+      "id": "live-933ac1e6c9",
+      "addedDate": "2026-12-12",
+      "archived": false,
+      "published": "2026-12-12T09:33:31.000Z",
+      "source": "ProPakistani",
+      "url": "https://propakistani.pk/2026/12/12/finnish-embassy-closure-leaves-pakistani-students-in-limbo/",
+      "title": "Finnish Embassy Closure Leaves Pakistani Students in Limbo",
+      "titleKo": "핀란드 대사관 폐쇄로 파키스탄 학생들이 림보에 갇혔습니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드 대사관 폐쇄로 파키스탄 학생들이 림보에 갇혔습니다."
+      ],
+      "summaryEn": [
+        "Finnish Embassy Closure Leaves Pakistani Students in Limbo"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-71717dfed6",
       "addedDate": "2026-12-11",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Laura Muro Connects Sustainability Research in Finland with Learning at SLU-Madrid : SLU"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-f62ca4b2bf",
-      "addedDate": "2026-11-12",
-      "archived": false,
-      "published": "2026-11-11T14:07:00.000Z",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/11/clean-technology/cefmof-introduces-hydrogen-technologies-to-schoolchildren-through-a-new-hands-on-learning-environment",
-      "title": "Hydrogen Technologies Learning for Schoolchildren",
-      "titleKo": "학생들을 위한 수소 기술 학습",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "학생들을 위한 수소 기술 학습"
-      ],
-      "summaryEn": [
-        "Hydrogen Technologies Learning for Schoolchildren"
       ],
       "body": [],
       "words": [],
