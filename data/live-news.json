@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-12T10:51:09.589Z",
+  "updated": "2026-12-13T08:56:31.796Z",
   "items": [
+    {
+      "id": "live-6587588061",
+      "addedDate": "2026-12-13",
+      "archived": false,
+      "published": "2026-12-12T10:12:07.000Z",
+      "source": "TechJuice",
+      "url": "https://www.techjuice.pk/finland-bound-pakistani-students-face-visa-delays-over-qatar-restrictions/",
+      "title": "Finland-Bound Pakistani Students Face Visa Delays Over Qatar Restrictions",
+      "titleKo": "핀란드행 파키스탄 학생들, 카타르 제한으로 인해 비자 지연 직면",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드행 파키스탄 학생들, 카타르 제한으로 인해 비자 지연 직면"
+      ],
+      "summaryEn": [
+        "Finland-Bound Pakistani Students Face Visa Delays Over Qatar Restrictions"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-933ac1e6c9",
       "addedDate": "2026-12-12",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Stillwater educator plans to open ONE Academy, visits Finland for a study tour of schools"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-307e8f78d5",
-      "addedDate": "2026-11-13",
-      "archived": false,
-      "published": "2026-11-12T17:29:51.000Z",
-      "source": "Saint Louis University",
-      "url": "https://www.slu.edu/madrid/news/2026/laura-muro-sustainability-research-in-finland.php",
-      "title": "Laura Muro Connects Sustainability Research in Finland with Learning at SLU-Madrid : SLU",
-      "titleKo": "Laura Muro, 핀란드의 지속 가능성 연구와 SLU-Madrid에서의 학습 연결 : SLU",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "Laura Muro, 핀란드의 지속 가능성 연구와 SLU-Madrid에서의 학습 연결 : SLU"
-      ],
-      "summaryEn": [
-        "Laura Muro Connects Sustainability Research in Finland with Learning at SLU-Madrid : SLU"
       ],
       "body": [],
       "words": [],
