@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-14T09:15:53.025Z",
+  "updated": "2026-12-15T15:10:36.941Z",
   "items": [
+    {
+      "id": "live-d73d776d28",
+      "addedDate": "2026-12-16",
+      "archived": false,
+      "published": "2026-12-15T12:49:31.000Z",
+      "source": "TheRadar",
+      "url": "https://theradar.ng/lifestyle/finland-can-now-pull-a-student-permit-over-social-assistance-even-a-spouses-claim",
+      "title": "Finland student permits and social assistance: new rule",
+      "titleKo": "핀란드 학생 허가증 및 사회 지원: 새로운 규칙",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드 학생 허가증 및 사회 지원: 새로운 규칙"
+      ],
+      "summaryEn": [
+        "Finland student permits and social assistance: new rule"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-8f867c73f2",
       "addedDate": "2026-12-14",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finland's Play-Based Education Model Plummets in Global Rankings"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-05224caab5",
-      "addedDate": "2026-11-15",
-      "archived": true,
-      "published": "2026-09-29T07:00:00.000Z",
-      "source": "Valtioneuvosto",
-      "url": "https://valtioneuvosto.fi/en/-/1410845/education-at-a-glance-women-make-up-most-teachers-but-remain-underrepresented-in-education-leadership",
-      "title": "Education at a Glance: Women make up most teachers, but remain underrepresented in education leadership",
-      "titleKo": "한 눈에 보는 교육: 교사의 대부분은 여성이지만 교육 리더십에서는 여전히 과소 대표됩니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "한 눈에 보는 교육: 교사의 대부분은 여성이지만 교육 리더십에서는 여전히 과소 대표됩니다."
-      ],
-      "summaryEn": [
-        "Education at a Glance: Women make up most teachers, but remain underrepresented in education leadership"
       ],
       "body": [],
       "words": [],
