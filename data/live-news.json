@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-15T15:10:36.941Z",
+  "updated": "2026-12-16T09:23:00.391Z",
   "items": [
+    {
+      "id": "live-316b8612ca",
+      "addedDate": "2026-12-16",
+      "archived": false,
+      "published": "2026-12-15T23:40:42.000Z",
+      "source": "Jade Hochschule",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXpoWl81Y0Nid1RXWTI0aGRJX0NsLWRWRklxaGRXUTNSQVJYOEo0amIzMl9rbGxvRHBaQVlsVms0d3JDQnBLaW9fam5tZmd6NU9TUTRIOTNJckRld2hmZmd2Z2xNZy03R2hUcldXV2NCNnU5Zm1vQXdON0xFQTcwQlRQNTZRekd6SWt5c0swS09pS0xqdXdlVi1JWFNCb1RBZ2VKc3dlLWg?oc=5",
+      "title": "Sustainability in tourism: Students develop sustainable hotel concepts",
+      "titleKo": "관광의 지속 가능성: 학생들은 지속 가능한 호텔 개념을 개발합니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "관광의 지속 가능성: 학생들은 지속 가능한 호텔 개념을 개발합니다."
+      ],
+      "summaryEn": [
+        "Sustainability in tourism: Students develop sustainable hotel concepts"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-d73d776d28",
       "addedDate": "2026-12-16",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Students Participate in New York Art Exhibition"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-71bb313a5d",
-      "addedDate": "2026-11-16",
-      "archived": true,
-      "published": "2026-09-25T07:00:00.000Z",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/english/market-money-en/2026/09/25/BAN4H35AWBC2FGWO5HXHW7MN5M/",
-      "title": "Finland's Play-Based Education Model Plummets in Global Rankings",
-      "titleKo": "핀란드의 놀이 기반 교육 모델이 글로벌 순위에서 급락했습니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드의 놀이 기반 교육 모델이 글로벌 순위에서 급락했습니다."
-      ],
-      "summaryEn": [
-        "Finland's Play-Based Education Model Plummets in Global Rankings"
       ],
       "body": [],
       "words": [],
