@@ -1,13 +1,33 @@
 {
-  "updated": "2026-12-16T09:23:00.391Z",
+  "updated": "2026-12-17T01:39:48.619Z",
   "items": [
+    {
+      "id": "live-5a4817ef59",
+      "addedDate": "2026-12-17",
+      "archived": false,
+      "published": "2026-12-16T11:04:50.000Z",
+      "source": "Yle News",
+      "url": "https://yle.fi/a/74-20262682?origin=rss",
+      "title": "Finland's education minister: S2 should be a transitional option, not permanent",
+      "titleKo": "핀란드 교육부 장관: S2는 영구적이 아닌 과도기적 옵션이어야 함",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "S2는 핀란드어를 제2언어로 사용하는 수업으로, 핀란드어 실력이 아직 원어민 수준에 도달하지 못한 학생들을 위한 핀란드 교육 시스템의 강의 계획서입니다."
+      ],
+      "summaryEn": [
+        "S2 are Finnish-as-second-language classes, a syllabus in Finland's education system for pupils whose Finnish skills are yet to reach a native level."
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-316b8612ca",
       "addedDate": "2026-12-16",
       "archived": false,
       "published": "2026-12-15T23:40:42.000Z",
       "source": "Jade Hochschule",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXpoWl81Y0Nid1RXWTI0aGRJX0NsLWRWRklxaGRXUTNSQVJYOEo0amIzMl9rbGxvRHBaQVlsVms0d3JDQnBLaW9fam5tZmd6NU9TUTRIOTNJckRld2hmZmd2Z2xNZy03R2hUcldXV2NCNnU5Zm1vQXdON0xFQTcwQlRQNTZRekd6SWt5c0swS09pS0xqdXdlVi1JWFNCb1RBZ2VKc3dlLWg?oc=5",
+      "url": "https://www.jade-hs.de/en/newsroom/sustainability-in-tourism-students-develop-sustainable-hotel-concepts/",
       "title": "Sustainability in tourism: Students develop sustainable hotel concepts",
       "titleKo": "관광의 지속 가능성: 학생들은 지속 가능한 호텔 개념을 개발합니다.",
       "tag": "교육 뉴스",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Kuwait eyes Finnish education practices to modernize curricula"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-a619d0857c",
-      "addedDate": "2026-11-17",
-      "archived": false,
-      "published": "2026-11-16T15:07:55.000Z",
-      "source": "CSUSM NewsCenter",
-      "url": "https://news.csusm.edu/students-participate-in-new-york-art-exhibition/",
-      "title": "Students Participate in New York Art Exhibition",
-      "titleKo": "뉴욕 미술전시회에 학생들 참가",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "뉴욕 미술전시회에 학생들 참가"
-      ],
-      "summaryEn": [
-        "Students Participate in New York Art Exhibition"
       ],
       "body": [],
       "words": [],
