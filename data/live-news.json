@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17T01:39:48.619Z",
+  "updated": "2026-12-18T00:02:09.399Z",
   "items": [
+    {
+      "id": "live-0aacdb8f46",
+      "addedDate": "2026-12-18",
+      "archived": false,
+      "published": "2026-12-17T22:00:51.000Z",
+      "source": "Poets&Quants for Undergrads",
+      "url": "https://poetsandquantsforundergrads.com/news/aaltos-apurva-ganoo-why-high-school-students-need-an-entrepreneurial-mindset/",
+      "title": "Aalto’s Apurva Ganoo: Why High School Students Need An Entrepreneurial Mindset",
+      "titleKo": "Aalto의 Apurva Ganoo: 고등학생에게 기업가 정신이 필요한 이유",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "Aalto의 Apurva Ganoo: 고등학생에게 기업가 정신이 필요한 이유"
+      ],
+      "summaryEn": [
+        "Aalto’s Apurva Ganoo: Why High School Students Need An Entrepreneurial Mindset"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-5a4817ef59",
       "addedDate": "2026-12-17",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finland Allows International Students to Work 30 Hours Per Week During Studies"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-3b11f87086",
-      "addedDate": "2026-11-18",
-      "archived": false,
-      "published": "2026-11-17T19:08:00.000Z",
-      "source": "Kuwait Times",
-      "url": "https://kuwaittimes.com/article/53874/kuwait/kuwait-eyes-finnish-education-practices-to-modernize-curricula/amp",
-      "title": "Kuwait eyes Finnish education practices to modernize curricula",
-      "titleKo": "쿠웨이트는 커리큘럼을 현대화하기 위해 핀란드 교육 관행을 주목하고 있습니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "쿠웨이트는 커리큘럼을 현대화하기 위해 핀란드 교육 관행을 주목하고 있습니다."
-      ],
-      "summaryEn": [
-        "Kuwait eyes Finnish education practices to modernize curricula"
       ],
       "body": [],
       "words": [],
