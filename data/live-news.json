@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-18T00:02:09.399Z",
+  "updated": "2026-12-19T00:00:03.348Z",
   "items": [
+    {
+      "id": "live-b7743e27a6",
+      "addedDate": "2026-12-19",
+      "archived": false,
+      "published": "2026-12-18T12:08:31.000Z",
+      "source": "Opetushallitus",
+      "url": "https://www.oph.fi/en/news/2026/finnish-national-agency-education-end-support-finnish-language-and-culture-teaching",
+      "title": "Finnish National Agency for Education to end support for Finnish language and culture teaching at universities abroad due to budget cuts",
+      "titleKo": "핀란드 교육청, 예산 삭감으로 해외 대학의 핀란드 언어 및 문화 교육 지원 중단",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드 교육청, 예산 삭감으로 해외 대학의 핀란드 언어 및 문화 교육 지원 중단"
+      ],
+      "summaryEn": [
+        "Finnish National Agency for Education to end support for Finnish language and culture teaching at universities abroad due to budget cuts"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-0aacdb8f46",
       "addedDate": "2026-12-18",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "The city has not disclosed which daycare facility was affected or whether the infected individual was a child or a staff member."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-4766e4f2e4",
-      "addedDate": "2026-11-19",
-      "archived": false,
-      "published": "2026-11-17T14:16:13.000Z",
-      "source": "Legit News",
-      "url": "https://www.legit.ng/world/1741845-finland-international-students-work-30-hours-week-studies/",
-      "title": "Finland Allows International Students to Work 30 Hours Per Week During Studies",
-      "titleKo": "핀란드에서는 유학생들이 학업 중 주당 30시간 일할 수 있도록 허용합니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드에서는 유학생들이 학업 중 주당 30시간 일할 수 있도록 허용합니다."
-      ],
-      "summaryEn": [
-        "Finland Allows International Students to Work 30 Hours Per Week During Studies"
       ],
       "body": [],
       "words": [],
