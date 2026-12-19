@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-19T00:00:03.348Z",
+  "updated": "2026-12-19T23:39:05.946Z",
   "items": [
+    {
+      "id": "live-055220d562",
+      "addedDate": "2026-12-20",
+      "archived": false,
+      "published": "2026-12-18T14:58:32.000Z",
+      "source": "TechPana",
+      "url": "https://techpana.com/en/nepali-students-represent-nepal-at-global-hackathon-final-in-finland/",
+      "title": "Four students from Nepal participated in the finals of the Innovation Global Hackathon held in Finland.",
+      "titleKo": "핀란드에서 열린 Innovation Global Hackathon 결승전에 네팔 학생 4명이 참가했습니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드에서 열린 Innovation Global Hackathon 결승전에 네팔 학생 4명이 참가했습니다."
+      ],
+      "summaryEn": [
+        "Four students from Nepal participated in the finals of the Innovation Global Hackathon held in Finland."
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-b7743e27a6",
       "addedDate": "2026-12-19",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finland sees lower student residence permit pleas in Jan-Sep"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-2747fe853b",
-      "addedDate": "2026-11-20",
-      "archived": false,
-      "published": "2026-11-19T10:18:33.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20257871?origin=rss",
-      "title": "Mpox case detected at a Turku daycare centre",
-      "titleKo": "투르쿠 어린이집에서 Mpox 사례 발견",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "시는 어느 보육시설이 영향을 받았는지, 감염자가 어린이인지 직원인지는 공개하지 않았다."
-      ],
-      "summaryEn": [
-        "The city has not disclosed which daycare facility was affected or whether the infected individual was a child or a staff member."
       ],
       "body": [],
       "words": [],
