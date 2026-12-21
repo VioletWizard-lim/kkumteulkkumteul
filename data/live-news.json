@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-19T23:39:05.946Z",
+  "updated": "2026-12-21T00:02:13.602Z",
   "items": [
+    {
+      "id": "live-e43a87c186",
+      "addedDate": "2026-12-21",
+      "archived": false,
+      "published": "2026-12-20T11:30:11.000Z",
+      "source": "Howl.link",
+      "url": "https://t.co/cBxGSLPSAt",
+      "title": "Sifuna demands prosecution of leaders linked to Finland education fraud",
+      "titleKo": "시푸나(Sifuna), 핀란드 교육 사기와 관련된 지도자 기소 요구",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "시푸나(Sifuna), 핀란드 교육 사기와 관련된 지도자 기소 요구"
+      ],
+      "summaryEn": [
+        "Sifuna demands prosecution of leaders linked to Finland education fraud"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-055220d562",
       "addedDate": "2026-12-20",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Work-based immigration to Finland rises as student applications drop by a third"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-0bb411e8d5",
-      "addedDate": "2026-11-21",
-      "archived": false,
-      "published": "2026-11-20T18:31:40.000Z",
-      "source": "Daily Finland",
-      "url": "https://www.dailyfinland.fi/national/52373/Finland-sees-lower-student-residence-permit-pleas-in-Jan-Sep",
-      "title": "Finland sees lower student residence permit pleas in Jan-Sep",
-      "titleKo": "핀란드, 1~9월 학생 거주 허가 감소 요청",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드, 1~9월 학생 거주 허가 감소 요청"
-      ],
-      "summaryEn": [
-        "Finland sees lower student residence permit pleas in Jan-Sep"
       ],
       "body": [],
       "words": [],
