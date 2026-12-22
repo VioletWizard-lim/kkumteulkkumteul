@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-21T00:02:13.602Z",
+  "updated": "2026-12-22T02:28:46.199Z",
   "items": [
+    {
+      "id": "live-ec91411be9",
+      "addedDate": "2026-12-22",
+      "archived": false,
+      "published": "2026-12-21T10:31:32.000Z",
+      "source": "Yle News",
+      "url": "https://yle.fi/a/74-20263450?origin=rss",
+      "title": "School cats foster a calmer, happier classroom in Porvoo",
+      "titleKo": "학교 고양이는 Porvoo에서 더 조용하고 행복한 교실을 조성합니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "한 교사는 고양이 두 마리를 교실에 데려오면 학생들의 집중력이 향상되고 감정을 더 편안하게 표현하는 데 도움이 된다고 말합니다."
+      ],
+      "summaryEn": [
+        "A teacher says bringing her two felines into the classroom helps improve pupils' concentration and makes them more comfortable expressing their emotions."
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-e43a87c186",
       "addedDate": "2026-12-21",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "32 Schools Vie for Round of 16 Berths as Mini World Cup Reaches Crucial Stage"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-1de7d66631",
-      "addedDate": "2026-11-22",
-      "archived": false,
-      "published": "2026-11-20T13:51:56.000Z",
-      "source": "Helsinki Times",
-      "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29517-work-based-immigration-to-finland-rises-as-student-applications-drop-by-a-third.html",
-      "title": "Work-based immigration to Finland rises as student applications drop by a third",
-      "titleKo": "학생 지원이 3분의 1로 감소함에 따라 핀란드로의 취업 이민이 증가했습니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "학생 지원이 3분의 1로 감소함에 따라 핀란드로의 취업 이민이 증가했습니다."
-      ],
-      "summaryEn": [
-        "Work-based immigration to Finland rises as student applications drop by a third"
       ],
       "body": [],
       "words": [],
