@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-23T00:53:35.339Z",
+  "updated": "2026-12-24T01:00:29.707Z",
   "items": [
+    {
+      "id": "live-a198b8d038",
+      "addedDate": "2026-12-24",
+      "archived": false,
+      "published": "2026-12-23T13:57:31.000Z",
+      "source": "Bloom Pakistan",
+      "url": "https://bloompakistan.com/aalto-university-offers-e2000-monthly-salary-for-summer-research-interns-in-finland/",
+      "title": "Aalto University Offers €2,000+ Monthly Salary for Summer Research Interns in Finland",
+      "titleKo": "Aalto University는 핀란드의 여름 연구 인턴에게 €2,000 이상의 월 급여를 제공합니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "Aalto University는 핀란드의 여름 연구 인턴에게 €2,000 이상의 월 급여를 제공합니다."
+      ],
+      "summaryEn": [
+        "Aalto University Offers €2,000+ Monthly Salary for Summer Research Interns in Finland"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-224ce9d53c",
       "addedDate": "2026-12-23",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finnish vegan hardcore band ECOTAGE bring animal liberation and old-school metallic hardcore to European DIY spaces"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-027a45a2be",
-      "addedDate": "2026-11-24",
-      "archived": false,
-      "published": "2026-11-23T18:46:27.000Z",
-      "source": "Bioengineer.org",
-      "url": "https://bioengineer.org/sensory-processing-sensitivity-profiles-associated-with-healthcare-students-mental-effort/",
-      "title": "Sensory Processing Sensitivity Profiles Associated With Healthcare Students’ Mental Effort",
-      "titleKo": "의료 학생의 정신적 노력과 관련된 감각 처리 민감도 프로필",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "의료 학생의 정신적 노력과 관련된 감각 처리 민감도 프로필"
-      ],
-      "summaryEn": [
-        "Sensory Processing Sensitivity Profiles Associated With Healthcare Students’ Mental Effort"
       ],
       "body": [],
       "words": [],
