@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T01:00:29.707Z",
+  "updated": "2026-12-25T00:57:56.488Z",
   "items": [
+    {
+      "id": "live-26f0295ca0",
+      "addedDate": "2026-12-25",
+      "archived": false,
+      "published": "2026-12-24T18:01:33.000Z",
+      "source": "BayToday.ca",
+      "url": "https://www.baytoday.ca/letters-to-the-editor/letter-ontario-must-prioritize-literacy-and-vulnerable-students-13155819",
+      "title": "LETTER: Ontario must prioritize literacy and vulnerable students",
+      "titleKo": "편지: 온타리오주는 읽기 쓰기 능력과 취약한 학생들을 우선시해야 합니다.",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "편지: 온타리오주는 읽기 쓰기 능력과 취약한 학생들을 우선시해야 합니다."
+      ],
+      "summaryEn": [
+        "LETTER: Ontario must prioritize literacy and vulnerable students"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-a198b8d038",
       "addedDate": "2026-12-24",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Some 13-year-old students at the school had eight hours of classes on Mondays, exceeding the legally-mandated limit by one hour."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-dd9731e6fb",
-      "addedDate": "2026-11-25",
-      "archived": false,
-      "published": "2026-11-24T13:30:41.000Z",
-      "source": "IDIOTEQ.com",
-      "url": "https://idioteq.com/finnish-vegan-hardcore-band-ecotage-touring/",
-      "title": "Finnish vegan hardcore band ECOTAGE bring animal liberation and old-school metallic hardcore to European DIY spaces",
-      "titleKo": "핀란드 비건 하드코어 밴드 ECOTAGE는 동물 해방과 구식 메탈 하드코어를 유럽 DIY 공간에 선보입니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "핀란드 비건 하드코어 밴드 ECOTAGE는 동물 해방과 구식 메탈 하드코어를 유럽 DIY 공간에 선보입니다."
-      ],
-      "summaryEn": [
-        "Finnish vegan hardcore band ECOTAGE bring animal liberation and old-school metallic hardcore to European DIY spaces"
       ],
       "body": [],
       "words": [],
