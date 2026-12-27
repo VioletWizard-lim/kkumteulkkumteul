@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-26T00:45:23.945Z",
+  "updated": "2026-12-27T00:14:42.591Z",
   "items": [
+    {
+      "id": "live-1b80a26a26",
+      "addedDate": "2026-12-27",
+      "archived": false,
+      "published": "2026-12-26T14:52:37.000Z",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms",
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "titleKo": "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상 정부 발표",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "예멘 타이즈 학교에 후티 반군 드론 공격, 7명 사망, 60명 부상 정부 발표"
+      ],
+      "summaryEn": [
+        "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-3b16d27469",
       "addedDate": "2026-12-26",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Child's play has proved costly for the City of Jyväskylä."
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-02f42f6434",
-      "addedDate": "2026-11-27",
-      "archived": false,
-      "published": "2026-11-26T13:01:47.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20259167?origin=rss",
-      "title": "\"Don't wake up at 36\" — Finland spends €250k educating uni students about fertility",
-      "titleKo": "\"36세에 깨어나지 마세요\" - 핀란드는 대학 학생들에게 출산에 관해 교육하는 데 25만 유로를 지출합니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "최근 정부는 사람들의 자녀 출산을 장려하기 위한 노력의 일환으로 젊은이들이 자신의 생물학적 시계를 이해하기를 원합니다."
-      ],
-      "summaryEn": [
-        "In its latest effort to encourage people to have children, the government wants young people to understand their biological clock."
       ],
       "body": [],
       "words": [],
