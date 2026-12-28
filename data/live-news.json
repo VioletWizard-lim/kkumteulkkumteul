@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-27T00:14:42.591Z",
+  "updated": "2026-12-28T00:26:07.273Z",
   "items": [
+    {
+      "id": "live-e13c0d9359",
+      "addedDate": "2026-12-28",
+      "archived": false,
+      "published": "2026-12-22T12:07:02.000Z",
+      "source": "Bota Sot",
+      "url": "https://www.botasot.info/en/evrope-bota/2150333/3-nxenes-jane-plagosur-ne-finlande-pas-te-shtenave-ne-nje-shkolle-jashte-helsinkit/",
+      "title": "3 students injured in Finland after shooting at school outside Helsinki",
+      "titleKo": "핀란드 헬싱키 외곽 학교 총격 사건으로 학생 3명 부상",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드 헬싱키 외곽 학교 총격 사건으로 학생 3명 부상"
+      ],
+      "summaryEn": [
+        "3 students injured in Finland after shooting at school outside Helsinki"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-1b80a26a26",
       "addedDate": "2026-12-27",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Ghana needs national conversation on purpose of education – UP’s Appiah Danquah"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-a27af2b1dd",
-      "addedDate": "2026-11-28",
-      "archived": false,
-      "published": "2026-11-27T09:14:46.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20259351?origin=rss",
-      "title": "City foots €645 bill after daycare kids pelt car with rocks",
-      "titleKo": "보육원 아이들이 자동차에 돌을 던진 후 시는 €645 청구서를 발부했습니다.",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "어린이 놀이는 Jyväskylä 시에 큰 비용이 드는 것으로 입증되었습니다."
-      ],
-      "summaryEn": [
-        "Child's play has proved costly for the City of Jyväskylä."
       ],
       "body": [],
       "words": [],
