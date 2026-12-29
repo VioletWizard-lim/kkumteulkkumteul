@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-28T00:26:07.273Z",
+  "updated": "2026-12-29T03:19:00.846Z",
   "items": [
+    {
+      "id": "live-2125d90e5d",
+      "addedDate": "2026-12-29",
+      "archived": false,
+      "published": "2026-12-29T00:10:09.000Z",
+      "source": "https://dailyasianage.com/",
+      "url": "https://dailyasianage.com/news/361542/sweden-and-finland-retrieve-printed-books-in-classrooms-virtual-stuff-does-not-suffice-to-educate-pupils",
+      "title": "Sweden and Finland Retrieve Printed Books in Classrooms: Virtual Stuff Does Not Suffice to Educate Pupils",
+      "titleKo": "스웨덴과 핀란드는 교실에서 인쇄된 책을 회수합니다: 가상 콘텐츠는 학생들을 교육하는 데 충분하지 않습니다",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "스웨덴과 핀란드는 교실에서 인쇄된 책을 회수합니다: 가상 콘텐츠는 학생들을 교육하는 데 충분하지 않습니다"
+      ],
+      "summaryEn": [
+        "Sweden and Finland Retrieve Printed Books in Classrooms: Virtual Stuff Does Not Suffice to Educate Pupils"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-e13c0d9359",
       "addedDate": "2026-12-28",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "From joining to becoming NATO: Learning how the alliance works"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-cd60eeee3b",
-      "addedDate": "2026-11-29",
-      "archived": false,
-      "published": "2026-11-28T15:09:41.000Z",
-      "source": "CitiNewsroom.com",
-      "url": "https://www.citinewsroom.com/2026/11/ghana-needs-national-conversation-on-purpose-of-education-ups-appiah-danquah/",
-      "title": "Ghana needs national conversation on purpose of education – UP’s Appiah Danquah",
-      "titleKo": "가나에는 교육 목적에 대한 국가적 대화가 필요합니다 – UP의 Appiah Danquah",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "가나에는 교육 목적에 대한 국가적 대화가 필요합니다 – UP의 Appiah Danquah"
-      ],
-      "summaryEn": [
-        "Ghana needs national conversation on purpose of education – UP’s Appiah Danquah"
       ],
       "body": [],
       "words": [],
