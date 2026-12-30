@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-29T03:19:00.846Z",
+  "updated": "2026-12-30T01:43:58.085Z",
   "items": [
+    {
+      "id": "live-15519ad539",
+      "addedDate": "2026-12-30",
+      "archived": false,
+      "published": "2026-12-29T22:41:14.000Z",
+      "source": "Legit.ng",
+      "url": "https://www.legit.ng/world/1749213-year-review-4-countries-increased-visa-application-fees-foreign-students-2026/",
+      "title": "Year-in-Review: 4 Countries that Increased Visa Application Fees for Foreign Students in 2026",
+      "titleKo": "연도 검토: 2026년에 외국인 학생에 대한 비자 신청 수수료를 인상한 4개 국가",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "연도 검토: 2026년에 외국인 학생에 대한 비자 신청 수수료를 인상한 4개 국가"
+      ],
+      "summaryEn": [
+        "Year-in-Review: 4 Countries that Increased Visa Application Fees for Foreign Students in 2026"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-2125d90e5d",
       "addedDate": "2026-12-29",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finland opens 2027 University scholarship opportunities for Nigerian Students; explains eligibility and application process"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-3b59d624ec",
-      "addedDate": "2026-11-30",
-      "archived": false,
-      "published": "2026-11-30T01:35:00.000Z",
-      "source": "Lowy Institute",
-      "url": "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works",
-      "title": "From joining to becoming NATO: Learning how the alliance works",
-      "titleKo": "NATO 가입에서 가입까지: 동맹이 어떻게 작동하는지 배우기",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "NATO 가입에서 가입까지: 동맹이 어떻게 작동하는지 배우기"
-      ],
-      "summaryEn": [
-        "From joining to becoming NATO: Learning how the alliance works"
       ],
       "body": [],
       "words": [],
