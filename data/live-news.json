@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-31T01:26:27.932Z",
+  "updated": "2027-01-01T01:44:42.935Z",
   "items": [
+    {
+      "id": "live-bdd5e41d75",
+      "addedDate": "2027-01-01",
+      "archived": false,
+      "published": "2027-01-01T00:01:42.000Z",
+      "source": "ETIAS.com",
+      "url": "https://etias.com/articles/finland-toughens-student-permits;-family-wait-due-in-april",
+      "title": "Finland toughens student permits; family wait due in April",
+      "titleKo": "핀란드는 학생 허가를 강화합니다. 가족은 4월까지 기다려야 합니다",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "핀란드는 학생 허가를 강화합니다. 가족은 4월까지 기다려야 합니다"
+      ],
+      "summaryEn": [
+        "Finland toughens student permits; family wait due in April"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-82103149ed",
       "addedDate": "2026-12-31",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Uasin Gishu Elders Plan Harambee to Rescue Families Who Lost 1 Billion in Finland-Canada Education Scandal"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-c0164259e9",
-      "addedDate": "2026-12-03",
-      "archived": false,
-      "published": "2026-12-01T12:51:10.000Z",
-      "source": "Yle News",
-      "url": "https://yle.fi/a/74-20259982?origin=rss",
-      "title": "Finnish schools advised to plan for drone threats",
-      "titleKo": "핀란드 학교에 드론 위협에 대비하라고 권고",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "올해 여러 대의 탄두 운반 드론이 핀란드 영토로 침입했습니다."
-      ],
-      "summaryEn": [
-        "Several warhead-carrying drones have strayed into Finnish territory this year."
       ],
       "body": [],
       "words": [],
