@@ -1,6 +1,26 @@
 {
-  "updated": "2027-01-01T01:44:42.935Z",
+  "updated": "2027-01-02T01:45:38.124Z",
   "items": [
+    {
+      "id": "live-940bf4cdbe",
+      "addedDate": "2027-01-02",
+      "archived": false,
+      "published": "2026-12-29T22:29:50.000Z",
+      "source": "TaxGuru",
+      "url": "https://taxguru.in/income-tax/surcharge-education-cess-cannot-levied-dtaa-tax-rate-itat-kolkata.html",
+      "title": "Surcharge and Education Cess Cannot Be Levied Over DTAA Tax Rate: ITAT Kolkata",
+      "titleKo": "추가 요금 및 교육세는 DTAA 세율에 대해 부과될 수 없습니다: ITAT 콜카타",
+      "tag": "교육 뉴스",
+      "summaryKo": [
+        "추가 요금 및 교육세는 DTAA 세율에 대해 부과될 수 없습니다: ITAT 콜카타"
+      ],
+      "summaryEn": [
+        "Surcharge and Education Cess Cannot Be Levied Over DTAA Tax Rate: ITAT Kolkata"
+      ],
+      "body": [],
+      "words": [],
+      "summaryMachine": true
+    },
     {
       "id": "live-bdd5e41d75",
       "addedDate": "2027-01-01",
@@ -576,26 +596,6 @@
       ],
       "summaryEn": [
         "Finland Education Scandal: Uasin Gishu Elders Turn to Kenyans to Raise Sh374 Million Nairobi Wire -"
-      ],
-      "body": [],
-      "words": [],
-      "summaryMachine": true
-    },
-    {
-      "id": "live-5f4de7b573",
-      "addedDate": "2026-12-04",
-      "archived": false,
-      "published": "2026-12-03T08:37:50.000Z",
-      "source": "Pulse Kenya",
-      "url": "https://www.pulse.co.ke/story/uasin-gishu-finland-canada-scandal-fundraiser-2026120307462494574",
-      "title": "Uasin Gishu Elders Plan Harambee to Rescue Families Who Lost 1 Billion in Finland-Canada Education Scandal",
-      "titleKo": "Uasin Gishu 장로들은 핀란드-캐나다 교육 스캔들에서 10억 달러를 잃은 가족을 구출하기 위해 Harambee를 계획합니다",
-      "tag": "교육 뉴스",
-      "summaryKo": [
-        "Uasin Gishu 장로들은 핀란드-캐나다 교육 스캔들에서 10억 달러를 잃은 가족을 구출하기 위해 Harambee를 계획합니다"
-      ],
-      "summaryEn": [
-        "Uasin Gishu Elders Plan Harambee to Rescue Families Who Lost 1 Billion in Finland-Canada Education Scandal"
       ],
       "body": [],
       "words": [],
